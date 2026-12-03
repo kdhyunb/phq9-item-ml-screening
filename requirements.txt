@@ -1,0 +1,14 @@
+# Python 3.12.7 was used for the reported results.
+scikit-learn==1.8.0
+xgboost==3.1.1
+lightgbm==4.6.0
+interpret==0.7.4
+optuna==4.5.0
+numpy
+pandas
+scipy
+matplotlib
+joblib
+pyreadstat   # reads the KNHANES .sav files
+openpyxl     # reads Japan.xlsx (external validation, optional)
+jupyterlab

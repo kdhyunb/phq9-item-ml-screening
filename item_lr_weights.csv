@@ -1,0 +1,13 @@
+﻿Term,Value,Unit,Relative weight (mean of items = 1)
+1 Anhedonia,-0.006901769824143955,log-odds per item point,-0.030905396501019793
+2 Depressed mood,0.5508624361081316,log-odds per item point,2.4667038222404205
+3 Sleep,0.21985574982677195,log-odds per item point,0.9844908327217605
+4 Fatigue,0.16236701738104303,log-odds per item point,0.7270623591785033
+5 Appetite,0.1307595942041593,log-odds per item point,0.5855276556826106
+6 Worthlessness/guilt,0.2476858466661546,log-odds per item point,1.1091110677336662
+7 Concentration,0.03092826089569673,log-odds per item point,0.138493486514823
+8 Psychomotor,0.3372475581182016,log-odds per item point,1.5101589546180645
+9 Death/self-harm thoughts,0.33706851485950906,log-odds per item point,1.5093572178111703
+Intercept,-4.584635502684965,log-odds,
+"Threshold (F2-maximizing), predicted probability",0.05190928573272721,probability,
+"Threshold (F2-maximizing), linear predictor",-2.9049524978118892,log-odds,
