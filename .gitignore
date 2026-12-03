@@ -1,0 +1,22 @@
+# Raw survey data (cannot be redistributed)
+*.sav
+HN*_ALL.*
+PNS_*.txt
+input_PNS_*.sas
+Japan.xlsx
+data/
+
+# Results folders hold individual-level files (predictions, SHAP values, folds, fitted models)
+runs/
+predictions.csv
+shap_values_*.csv
+folds/
+final_models/
+*.joblib
+config.json
+
+# Editor and Python files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
